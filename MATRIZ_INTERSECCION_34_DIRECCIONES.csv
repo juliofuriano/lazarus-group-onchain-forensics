@@ -1,0 +1,35 @@
+address,label_master,label_binance,Apariciones_Lazarus,Apariciones_Binance,Categoria
+0xB685760EBD368a891F27ae547391F4E2A289895b,Bridgers: Bridgers1.1 (BRIDGERS) (0xB68),Bridgers: Bridgers1.1 (BRIDGERS) (0xB68),64 txs (2024-10-30 a 2025-03-18),"1 txs (1 prev, 0 post)",Bridge / Cross-chain
+TX5XiRXdyz7sdFwF5mnhT1QoGCpbkncpke,NEAR Intents: Bridge Hot Wallet (TX5Xi),NEAR Intents: Bridge Hot Wallet (TX5Xi),1 txs (2025-12-12 a 2025-12-12),"11 txs (11 prev, 0 post)",Bridge / Cross-chain
+bc1qd5gsu875lekewcel0p6wvuev25ynn7ee79g3lf,THORChain: Vault (bc1qd),THORChain: Vault (bc1qd),1 txs (2026-10-20 a 2026-10-20),"4 txs (0 prev, 4 post)",Bridge / Cross-chain
+0x11235534a66A33c366b84933D5202c841539D1C9,Bitget Wallet (Prev. Bitkeep) (0x112),Bitget Wallet (Prev. Bitkeep) (0x112),3 txs (2025-02-24 a 2025-03-06),"1 txs (1 prev, 0 post)",CEX Hot Wallet
+0x28C6c06298d514Db089934071355E5743bf21d60,Binance: Hot Wallet (0x28C),Binance: Hot Wallet (0x28C),67 txs (2021-05-20 a 2023-03-29),"4 txs (0 prev, 4 post)",CEX Hot Wallet
+0x46340b20830761efd32832A74d7169B29FEB9758,Crypto.com: Hot Wallet (0x463),Crypto.com: Hot Wallet (0x463),1 txs (2020-08-31 a 2020-08-31),"2 txs (2 prev, 0 post)",CEX Hot Wallet
+0x9f8c163cBA728e99993ABe7495F06c0A3c8Ac8b9,Binance: Hot Wallet (0x9f8),Binance: Hot Wallet (0x9f8),7 txs (2021-10-18 a 2022-03-29),"2 txs (0 prev, 2 post)",CEX Hot Wallet
+0xB38e8c17e38363aF6EbdCb3dAE12e0243582891D,Binance: Hot Wallet (0xB38),Binance: Hot Wallet (0xB38),1 txs (2025-02-28 a 2025-02-28),"1 txs (0 prev, 1 post)",CEX Hot Wallet
+0xDFd5293D8e347dFe59E90eFd55b2956a1343963d,Binance: Hot Wallet (0xDFd),Binance: Hot Wallet (0xDFd),31 txs (2021-06-01 a 2025-02-25),"9 txs (0 prev, 9 post)",CEX Hot Wallet
+0xEF3aeFf9A5F61C6Dda33069c58C1434006e13B20,Bybit: Hot Wallet (0xEF3),Bybit: Hot Wallet (0xEF3),63 txs (2025-11-24 a 2026-04-06),"1 txs (0 prev, 1 post)",CEX Hot Wallet
+0xa180Fe01B906A1bE37BE6c534a3300785b20d947,Binance: Hot Wallet (0xa18),Binance: Hot Wallet (0xa18),18 txs (2021-10-08 a 2026-03-18),"1 txs (1 prev, 0 post)",CEX Hot Wallet
+TAzsQ9Gx8eqFNFSKbeXrbi45CuVPHzA8wr,Binance: Hot Wallet (TAzsQ),Binance: Hot Wallet (TAzsQ),1 txs (2025-03-04 a 2025-03-04),"73 txs (71 prev, 2 post)",CEX Hot Wallet
+TBA6CypYJizwA9XdC7Ubgc5F1bxrQ7SqPt,Gate: Hot Wallet (TBA6C),Gate: Hot Wallet (TBA6C),5 txs (2025-11-27 a 2025-12-16),"1 txs (1 prev, 0 post)",CEX Hot Wallet
+TJDENsfBJs4RFETt1X1W8wMDc8M5XnJhCe,Binance: Hot Wallet (TJDEN),Binance: Hot Wallet (TJDEN),1 txs (2025-11-26 a 2025-11-26),"63 txs (61 prev, 2 post)",CEX Hot Wallet
+bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h,Binance: Hot Wallet (bc1qm),Binance: Hot Wallet (bc1qm),66 txs (2022-03-10 a 2025-02-25),"13 txs (0 prev, 13 post)",CEX Hot Wallet
+0x0000000000000000000000000000000000000000,Null Address (0x000),Null Address (0x000),123 txs (2020-11-11 a 2025-03-29),"3 txs (1 prev, 2 post)",Contrato / Servicio Público
+TFGDbUyP8xez44C76fin3bn3Ss6jugoUwJ,SUN.io: S-USDT-TRX Token (TFGDb),SUN.io: S-USDT-TRX Token (TFGDb),24 txs (2023-09-12 a 2025-03-15),"1 txs (0 prev, 1 post)",Contrato / Servicio Público
+0x000000000004444c5dc75cB358380D2e3dE08A90,Uniswap: PoolManager (0x000),Uniswap: PoolManager (0x000),1 txs (2025-06-18 a 2025-06-18),"20 txs (0 prev, 20 post)",DEX / Router
+0x1d42064Fc4Beb5F8aAF85F4617AE8b3b5B8Bd801,Uniswap: UNI (0x1d4),Uniswap: UNI (0x1d4),1 txs (2023-09-12 a 2023-09-12),"19 txs (0 prev, 19 post)",DEX / Router
+0x3041CbD36888bECc7bbCBc0045E3B1f144466f5f,Uniswap: USDC-USDT (0x304),Uniswap: USDC-USDT (0x304),14 txs (2020-10-28 a 2021-03-24),"1 txs (0 prev, 1 post)",DEX / Router
+0x3416cF6C708Da44DB2624D63ea0AAef7113527C6,Uniswap: USDC-USDT 4 (0x341),Uniswap: USDC-USDT 4 (0x341),20 txs (2021-11-18 a 2025-03-03),"1 txs (0 prev, 1 post)",DEX / Router
+0x4585FE77225b41b697C938B018E2Ac67Ac5a20c0,Uniswap: WBTC 2 (0x458),Uniswap: WBTC 2 (0x458),13 txs (2021-07-20 a 2025-03-04),"3 txs (0 prev, 3 post)",DEX / Router
+0x56534741CD8B152df6d48AdF7ac51f75169A83b2,Uniswap: WBTC-USDT 2 (0x565),Uniswap: WBTC-USDT 2 (0x565),14 txs (2024-10-29 a 2025-02-23),"2 txs (0 prev, 2 post)",DEX / Router
+0x5aB53EE1d50eeF2C1DD3d5402789cd27bB52c1bB,Uniswap: AAVE (0x5aB),Uniswap: AAVE (0x5aB),1 txs (2023-09-12 a 2023-09-12),"9 txs (0 prev, 9 post)",DEX / Router
+0x77b2043768d28E9C9aB44E1aBfC95944bcE57931,Stargate: StargatePoolNative (0x77b),Stargate: StargatePoolNative (0x77b),31 txs (2024-11-07 a 2025-03-20),"1 txs (1 prev, 0 post)",DEX / Router
+0x881D40237659C251811CEC9c364ef91dC08D300C,MetaMask: Swap Router (0x881),MetaMask: Swap Router (0x881),5 txs (2020-11-04 a 2025-02-24),"2 txs (0 prev, 2 post)",DEX / Router
+0x9008D19f58AAbD9eD0D60971565AA8510560ab41,CoW Protocol: Settlement (0x900),CoW Protocol: Settlement (0x900),92 txs (2024-03-06 a 2026-09-15),"2 txs (2 prev, 0 post)",DEX / Router
+0x9333C74BDd1E118634fE5664ACA7a9710b108Bab,Dex Router (OKX): DEX Router (0x933),Dex Router (OKX): DEX Router (0x933),8 txs (2025-02-27 a 2025-03-03),"1 txs (1 prev, 0 post)",DEX / Router
+0xF9a521579c09aC3aDdc2fCf7B705284E15b5e579,Bridgers: Bridgers Swap1.1 (BRIDGERSSWAP) (0xF9a),Bridgers: Bridgers Swap1.1 (BRIDGERSSWAP) (0xF9a),17 txs (2024-10-29 a 2025-03-23),"1 txs (1 prev, 0 post)",DEX / Router
+0xb1E4E25b1938c78Ec0b21cCb2D6a0Be60aA7E63f,Dex Router (OKX) (0xb1E),Dex Router (OKX): Pancake V3 Adapter (0xb1E),2 txs (2025-03-03 a 2025-03-03),"2 txs (2 prev, 0 post)",DEX / Router
+0xc7bBeC68d12a0d1830360F8Ec58fA599bA1b0e9b,Uniswap: V3 Pool (0xc7b),Uniswap: V3 Pool (0xc7b),8 txs (2025-02-23 a 2025-02-26),"1 txs (0 prev, 1 post)",DEX / Router
+TKzxdSv2FZKQrEqkKVgp5DcwEXBEKMg2Ax,SUN.io: Router V2 (TKzxd),SUN.io: Router V2 (TKzxd),23 txs (2023-09-12 a 2023-09-12),"1 txs (0 prev, 1 post)",DEX / Router
+0x12D66f87A04A9E220743712cE6d9bB1B5616B8Fc,Tornado.Cash: 0.1 ETH (0x12D),Tornado.Cash: 0.1 ETH (0x12D),3 txs (2021-11-29 a 2025-02-28),"5 txs (2 prev, 3 post)",Mezclador de Privacidad
+0x47CE0C6eD5B0Ce3d3A51fdb1C52DC66a7c3c2936,Tornado.Cash: 1 ETH (0x47C),Tornado.Cash: 1 ETH (0x47C),1 txs (2025-02-28 a 2025-02-28),"1 txs (0 prev, 1 post)",Mezclador de Privacidad
